@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrasi Sistem Jaringan</title>
+    <style>
+        /* CSS untuk desain dark mode */
+        body {
+            font-family: 'Roboto', Arial, sans-serif; /* Font lebih modern */
+            margin: 0;
+            padding: 0;
+            background-color: #121212; /* Latar hitam gelap */
+            color: #e0e0e0; /* Teks abu terang */
+        }
+        
+        header {
+            background: linear-gradient(135deg, #6a1b9a, #4a148c); /* Gradient ungu gelap */
+            color: white;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Bayangan lebih tebal */
+            border-bottom-left-radius: 15px;
+            border-bottom-right-radius: 15px;
+        }
+        
+        nav {
+            background-color: #1e1e1e; /* Latar gelap untuk navigasi */
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: #ab47bc; /* Ungu muda */
+            font-weight: bold;
+            transition: color 0.4s, transform 0.3s; /* Efek transisi halus */
+        }
+        
+        nav a:hover {
+            color: #ce93d8; /* Ungu lebih terang saat hover */
+            transform: scale(1.1); /* Efek zoom kecil */
+        }
+        
+        section {
+            padding: 50px 30px;
+            margin: 30px auto;
+            max-width: 900px;
+            background-color: #1e1e1e; /* Latar gelap untuk section */
+            border-radius: 15px; /* Sudut lebih melengkung */
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); /* Bayangan lebih dramatis */
+        }
+        .profil-card {
+             display: grid;
+             grid-template-columns: 1fr 2fr;
+             gap: 2rem;
+             padding: 2rem;
+             border-radius: 15px;
+             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+             animation: fadeIn 1s ease-in;
+        }
+
+        .profil-image img {
+             width: 100%;
+             height: 300px;
+             object-fit: cover;
+             border-radius: 10px;
+             transition: transform 0.3s ease;
+        }
+
+        .profil-image img:hover {
+             transform: scale(1.05);
+        }
+
+        .profil-info p {
+             margin-right: 1rem;
+             font-size: 1.1rem;
+             line-height: 1.8;
+        }
+        h2 {
+            color: #ab47bc; /* Ungu untuk heading */
+            border-bottom: 3px solid #6a1b9a; /* Garis bawah gradient */
+            padding-bottom: 15px;
+            text-transform: uppercase; /* Huruf kapital untuk tampilan modern */
+        }
+        
+        h3 {
+            color: #ce93d8;
+        }
+        
+        p {
+            line-height: 1.8;
+            font-size: 16px;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 2px solid #ab47bc; /* Border ungu */
+            border-radius: 10px;
+            margin-top: 20px;
+            transition: transform 0.3s; /* Efek hover pada gambar */
+        }
+        
+        img:hover {
+            transform: scale(1.05); /* Zoom gambar saat dihover */
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #4a148c, #6a1b9a);
+            color: white;
+            margin-top: 40px;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Administrasi Sistem Jaringan</h1>
+    </header>
+    
+    <nav>
+        <a href="#profil">Profil</a>
+        <a href="#materi">Materi</a>
+    </nav>
+    
+    <section id="profil">
+        <div class="container">
+        <h2>Halaman Profil</h2>
+        <div class="profil-card">
+            <div class="profil-image">
+                <img src="mepin.jpg" alt="Foto Profil">
+            </div>
+            <div class="profil-info"></div>
+        <p><strong>Nama:</strong> Melvin Gustavian R</p>
+        <p><strong>Hobi:</strong> futsal</p>
+        <p><strong>Cita-cita:</strong> pengusaha </p>
+        <p><strong>Alamat:</strong> jl mesjid nurul iman Rt05/05</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="materi">
+        <h2>Halaman Materi: Penghantar Hosting dan Control Panel Hosting</h2>
+        <p>Di bawah ini adalah penjelasan singkat tentang <strong>penghantar hosting</strong> (yang dimaknai sebagai bandwidth atau data transfer hosting) dan <strong>control panel hosting</strong>. Ini adalah bagian penting dalam administrasi sistem jaringan.</p>
+        
+        <h3>1. Apa Itu Hosting?</h3>
+        <p>Hosting adalah layanan penyimpanan file website di server internet, memungkinkan akses global. Jenisnya termasuk shared (murah untuk pemula), VPS (lebih kuat), dedicated (eksklusif), dan cloud (skalabel). Manfaat: Uptime tinggi, backup, dan keamanan SSL.</p>
+        <h3>Jenis-Jenis Hosting:</h3>
+        <ul>
+        <li><strong>Shared Hosting:</strong> Cocok untuk pemula atau situs kecil (blog, portfolio). Beberapa situs berbagi satu server, murah (Rp 10.000-50.000/bulan), tapi performa bisa dipengaruhi pengguna lain. Contoh provider: Hostinger, Rumahweb.</li>
+        <li><strong>VPS (Virtual Private Server):</strong> Server virtual yang dibagi tapi lebih isolated. Lebih kuat untuk situs menengah (e-commerce), harga Rp 100.000-500.000/bulan. Anda punya akses root untuk kustomisasi.</li>
+        <li><strong>Dedicated Server:</strong> Server fisik eksklusif untuk satu situs, ideal untuk perusahaan besar atau traffic tinggi. Mahal (Rp 1-5 juta/bulan), tapi performa maksimal dan aman.</li>
+        <li><strong>Cloud Hosting:</strong> Berbasis cloud (seperti AWS, Google Cloud), skalabel otomatis. Bayar sesuai penggunaan, cocok untuk situs dinamis dengan traffic fluktuatif.</li>
+        </ul>
+        <img src="jenis hosting.png" alt="Contoh Gambar Hosting">
+        
+        <h3>2. Control Panel Hosting</h3>
+        <p>Control panel hosting adalah interface pengguna (dashboard) yang memudahkan Anda mengelola server hosting, seperti mengupload file, mengatur email, dan memantau performa website. Contoh populer adalah cPanel atau Plesk.</p>
+        <p>Fungsi utama: 
+            - Mengelola domain dan subdomain.
+            - Membuat akun email.
+            - Memantau penggunaan resources seperti CPU dan storage.
+        </p>
+        <img src="contoh1.png" alt="Contoh Gambar Control Panel Hosting">
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Administrasi Sistem Jaringan. Dibuat untuk tujuan edukasi.</p>
+    </footer>
+</body>
+</html>
